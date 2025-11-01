@@ -1,0 +1,189 @@
+/* Library Page Specific Styles */
+.library-page {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    padding-bottom: 100px;
+}
+
+.library-content {
+    flex: 1;
+    padding: 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.library-heading {
+    font-size: 28px;
+    font-weight: 500;
+    color: #202123;
+    margin-bottom: 32px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid #202123;
+    display: inline-block;
+}
+
+.images-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.image-card {
+    aspect-ratio: 1;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+    background: white;
+}
+
+.image-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.image-placeholder {
+    width: 100%;
+    height: 100%;
+}
+
+.form-input,
+.form-textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #e5e5e5;
+    border-radius: 6px;
+    font-size: 12px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+    border-color: #8B5CF6;
+}
+
+.form-input::placeholder,
+.form-textarea::placeholder {
+    color: #999;
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+}
+
+.form-textarea {
+    resize: vertical;
+    min-height: 60px;
+}
+
+.form-submit {
+    width: 100%;
+    padding: 10px;
+    background-color: #8B5CF6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.form-submit:hover {
+    background-color: #7C3AED;
+}
+
+.input-container-bottom {
+    position: fixed;
+    bottom: 20px;
+    left: 260px;
+    right: 40px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    z-index: 100;
+}
+
+.input-container-bottom .input-wrapper {
+    display: flex;
+    gap: 12px;
+    background: white;
+    padding: 8px;
+    border-radius: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.input-container-bottom .voice-btn,
+.input-container-bottom .settings-btn {
+    background: none;
+    border: none;
+    color: #8e8e8e;
+    cursor: pointer;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    border-radius: 50%;
+    transition: background-color 0.2s;
+}
+
+.input-container-bottom .voice-btn:hover,
+.input-container-bottom .settings-btn:hover {
+    background-color: #f5f5f5;
+    color: #202123;
+}
+
+.nav-item.active {
+    background-color: #ececec;
+}
+
+@media (max-width: 1024px) {
+    .images-grid {
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .library-content {
+        padding: 20px;
+    }
+    
+    .library-heading {
+        font-size: 24px;
+        margin-bottom: 24px;
+    }
+    
+    .images-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+    
+    .input-container-bottom {
+        left: 0;
+        right: 20px;
+        bottom: 16px;
+    }
+    
+    .library-page {
+        padding-bottom: 100px;
+    }
+}
+
+@media (max-width: 480px) {
+    .images-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .library-content {
+        padding: 16px;
+    }
+    
+    .library-heading {
+        font-size: 20px;
+    }
+}
